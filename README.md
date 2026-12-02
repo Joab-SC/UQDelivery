@@ -9,6 +9,10 @@ Proyecto de Ingeniería de Sistemas · Universidad del Quindío.
 
 Las decisiones del proyecto (arquitectura, reglas de negocio, forma de trabajo) están en [CLAUDE.md](CLAUDE.md).
 
+## Qué hace la aplicación
+
+UQDelivery es un proyecto de equipo para gestionar envíos urbanos. Los remitentes consultan tarifas y solicitan envíos, los repartidores gestionan las entregas y los administradores configuran las tarifas. La interfaz de Angular consume la API REST de Spring Boot y la aplicación guarda los datos en PostgreSQL.
+
 ## Requisitos
 
 - Java 21
@@ -54,14 +58,7 @@ En Windows (PowerShell): `.\gradlew.bat bootRun`.
 **Cada vez que arranca, el back borra y crea la base desde cero** y carga los datos de prueba de
 `backend/src/main/resources/data.sql`. Lo que guardes mientras la app corre se pierde al reiniciarla.
 
-Usuarios de prueba, todos con la contraseña `Clave123*`:
-
-| Correo | Rol |
-|---|---|
-| `admin@uqdelivery.co` | ADMIN |
-| `emisor@uqdelivery.co` | EMISOR |
-| `repartidor@uqdelivery.co` | REPARTIDOR |
-| `carlos@uqdelivery.co` | REPARTIDOR |
+El entorno local carga usuarios de prueba. Configura los datos de acceso de los perfiles que necesites antes de iniciar sesión.
 
 También trae la configuración de tarifas y un envío en cada estado.
 
